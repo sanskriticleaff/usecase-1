@@ -1,0 +1,22 @@
+* {
+    background-color: #dee0e3;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.logo {
+  display: flex;
+  height: 50px;
+  width: 50px;
+}
+
+.head {
+    display: flex;
+    justify-content: end;
+    margin-top: -60px; ;
+}
+
+.contact {
+    display: flex;
+    gap: 1.5rem;
+}
+
